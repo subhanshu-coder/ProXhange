@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProXhange - Features</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, p {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Animated Background */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .animated-bg span {
+            position: absolute;
+            display: block;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            animation: float 10s infinite ease-in-out;
+        }
+
+        .animated-bg span:nth-child(1) {
+            top: 10%;
+            left: 20%;
+            animation-delay: 0s;
+        }
+
+        .animated-bg span:nth-child(2) {
+            top: 30%;
+            left: 50%;
+            animation-delay: 2s;
+        }
+
+        .animated-bg span:nth-child(3) {
+            top: 70%;
+            left: 80%;
+            animation-delay: 4s;
+        }
+
+        .animated-bg span:nth-child(4) {
+            top: 50%;
+            left: 10%;
+            animation-delay: 6s;
+        }
+
+        .animated-bg span:nth-child(5) {
+            top: 80%;
+            left: 40%;
+            animation-delay: 8s;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(-50px) scale(1.2);
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #ff7e5f, #feb47b);
+            color: white;
+            animation: fadeIn 2s ease-in-out;
+            border-radius: 10px;
+            margin: 20px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .header button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #fff;
+            color: #ff7e5f;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .header button:hover {
+            background: #ff7e5f;
+            color: #fff;
+        }
+
+        /* Features Section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 50px 20px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: #feb47b;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 1rem;
+            color: #ddd;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 20px;
+        }
+
+        .testimonials h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .testimonial {
+            display: inline-block;
+            max-width: 300px;
+            margin: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .testimonial p {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .testimonial .author {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Discover the Features of ProXhange</h1>
+        <p>Experience seamless currency exchange with cutting-edge features and a user-friendly interface.</p>
+        <button onclick="window.location.href='login.html'">Sign Up / Login</button>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features container">
+        <div class="feature-card">
+            <i class="fas fa-exchange-alt"></i>
+            <h3>Real-Time Exchange Rates</h3>
+            <p>Get the most accurate and up-to-date exchange rates for over 150 currencies worldwide.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-sync-alt"></i>
+            <h3>Get Updated with Real Conversion</h3>
+            <p>Stay informed with real-time updates on currency conversion rates and trends.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Historical Data Insights</h3>
+            <p>Analyze past trends with detailed historical data to make informed decisions.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-paint-brush"></i>
+            <h3>Interactive UI Design</h3>
+            <p>Enjoy a visually appealing and interactive interface for a seamless experience.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-globe"></i>
+            <h3>Global Coverage</h3>
+            <p>Convert currencies from anywhere in the world with our extensive global network.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-user-friends"></i>
+            <h3>User-Friendly Interface</h3>
+            <p>Navigate effortlessly with our clean and simple design tailored for all users.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>What Our Users Say</h2>
+        <div class="testimonial">
+            <p>"ProXhange has made currency conversion so easy and reliable. Highly recommended!"</p>
+            <span class="author">- John Doe</span>
+        </div>
+        <div class="testimonial">
+            <p>"The real-time rates and secure transactions give me peace of mind."</p>
+            <span class="author">- Jane Smith</span>
+        </div>
+        <div class="testimonial">
+            <p>"I love the interactive design. It makes currency conversion fun and easy!"</p>
+            <span class="author">- Sarah Lee</span>
+        </div>
+    </section>
+
+</body>
+</html>

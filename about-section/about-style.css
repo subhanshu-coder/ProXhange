@@ -1,0 +1,482 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1f1e1e;
+    padding: 15px 25px;
+    color: white;
+    position: relative;
+    border-radius: 15px;
+    width: 1400px;
+    height: 550px;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #8A2BE2, #00BFFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Desktop Navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff9800;
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;  /* ✅ Hide by default */
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: #181818;
+        width: 200px;
+        border-radius: 8px;
+        padding: 10px;
+    
+    }
+
+    .nav-links.show {
+        display: flex; /* ✅ Show when toggled */
+    }
+
+    .nav-links li {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .hamburger-menu {
+        display: block; /* ✅ Ensure hamburger is visible */
+    }
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #121212;
+    box-shadow: 0 4px 10px rgba(145, 143, 143, 0.5); /* Adds subtle shadow */ 
+    color: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    z-index: 1000; 
+}
+
+
+/* Navbar Container */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 50px;
+}
+
+
+/* Navigation Links */
+.nav-links {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap; /* Allows links to wrap instead of disappearing */
+    justify-content: center;
+    gap: 15px;
+    margin-right: -15px;
+}
+
+/* Default Link Styles */
+/* Default Link Styles */
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 15px;
+    transition: color 0.3s, background 0.3s;
+    border-radius: 5px;
+}
+
+/* Hover & Click Effect in Dark Mode */
+body.dark-theme .nav-links a:hover,
+body.dark-theme .nav-links a:focus,
+body.dark-theme .nav-links a:active {
+    color: #fdfafa !important;  /* Black text inside the box */
+    background: #fbfbf8 !important; /* Bright orange box */
+    border-radius: 5px;
+    padding: 8px 15px;
+}
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* background-color: #0a0a0a; Default background */
+    transition: background-color 0.4s ease-in-out;
+    color: rgb(202, 132, 132);
+}
+
+/* Apply Container Background to the Whole Page */
+body {
+    background: linear-gradient(135deg, #223a53, #03367d);
+    transition: background 0.4s ease-in-out;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Container */
+.outer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    width: 1000px;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 0px;
+
+}
+
+/* Inner Container (Everything inside here) */
+.inner-container {
+    display: flex;
+    position: relative;
+
+    /* flex-direction:row; */
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(20, 19, 19, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 5px 10px  rgba(196, 195, 195, 0.2);
+    max-width: 1300px;
+    width: 500%;
+    height: 600px;
+    top: 20px;
+    overflow: hidden; 
+}
+.inner-container {
+    position: relative;
+    width: 100%; /* Adjust width as needed */
+    max-width: 1200px; /* Set a max width */
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.8); /* Inner container background */
+    border-radius: 20px; /* Rounded corners */
+    overflow: hidden; /* Hide overflow */
+}
+
+/* Animated Border Effect */
+.inner-container::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    border-radius: 20px;
+    border-color: linear-gradient(90deg, #8A2BE2, #00BFFF, #FF4500, #8A2BE2);
+    background-size: 400%;
+    z-index: -1;
+    animation: borderAnimation 3s linear infinite;
+}
+
+/* Keyframe Animation */
+@keyframes borderAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Each Sentence in Separate Box */
+.text-box {
+    background: rgba(216, 122, 122, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.text-box h1 {
+    background: linear-gradient(90deg, #8A2BE2, #00BFFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem; /* Adjust as needed */
+    font-weight: bold;
+}
+
+
+/* Text Container */
+.text-container {
+    width: 50%;
+    padding-right: 10px;
+   
+}
+
+.text-container h1 {
+    font-size: 3.5rem;
+    /* background: linear-gradient(90deg, #8A2BE2, #00BFFF); */
+    -webkit-background-clip: text;
+    background-clip: text;
+    /* color:linear-gradient(90deg, #8A2BE2, #00BFFF); */
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+/* .text-box h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+} */
+
+
+.text-container p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+    color: #dde0e3;
+}
+
+/* Profile Icon */
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* iPhone Front Image */
+.iphone-container {
+    position: relative;
+    /* background: white; */
+    /* border-radius: 40px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out; */
+    width: 270px;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    /* justify-content: right; */
+    margin-left: 0px;
+    bottom: 40px;
+}
+
+.iphone-image {
+    width: 100%;
+    height: auto;
+    /* bottom: 20px; */
+}
+
+/* Status Bar */
+.status-bar {
+    position: absolute;
+    top: 12px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+}
+
+.time {
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    color: black;
+}
+
+.right-icons {
+    position: absolute;
+    right: 12px;
+    display: flex;
+    gap: 5px;
+    top: 12px;
+}
+
+.right-icons img {
+    width: 17px;
+}
+
+/* Profile Icon & Welcome Text */
+/* .profile-welcome {
+    position: absolute;
+    top: 50px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.profile-welcome img {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+   
+}
+
+.profile-welcome p {
+    font-size: 12px;
+    color: rgb(20, 19, 19);
+    top: 10px;
+} */
+/* Profile & Welcome Section */
+/* Header Section */
+.header-section {
+    position: absolute;
+    top: 60px; /* Adjust positioning */
+    right: 15px;
+    width: 85%;
+    display: flex;
+    justify-content: space-between; /* Profile on left, Bell on right */
+    align-items: center;
+    padding: 0 5px;
+}
+
+/* Profile Container (Profile Icon + Welcome Text) */
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* text-align: center; */
+    gap: 0px;
+}
+
+/* Profile Icon */
+.profile-icon {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 32px;
+}
+
+/* Welcome Text */
+/* .Welcome-text {
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(11, 11, 11); */
+    /* bottom: 1px; Space below the profile icon */
+/* } */
+.Welcome-text {
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+    margin-top: -8px; /* 0.5 cm gap */
+    text-align: center;
+   margin-left: 8px;
+}
+
+
+/* Bell Icon (Right Side) */
+/* .bell-icon {
+    width: 15px;
+    height: 15px;
+    margin-bottom: 65px;
+    right: 5px;
+} */
+.bell-icon {
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    right: 10px; /* Aligns to the right */
+    top: 0px; /* Positions correctly */
+}
+
+/* Currency Converter Graph */
+.currency-converter {
+    position: absolute;
+    top: 110px;
+    width: 80%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.currency-converter img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* Bottom Navigation Icons */
+.bottom-icons {
+    position: absolute;
+    top: 470px;
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+}
+.bottom-icons .icon span {
+    display: block;
+    font-size: 12px;
+    color: #555;
+}
+
+
+.icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 10px;
+}
+
+.icon img {
+    width: 20px;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+.icon span {
+    margin-bottom: 5px;
+    color: black;
+}
+/* Responsive */
+@media (max-width: 480px) {
+    .inner-container {
+        /* width: 80%; */
+        flex-direction: column;
+        align-items: center;
+    }
+    .text-container {
+        width: 100%;
+        text-align: center;
+        content: center;
+    }
+}

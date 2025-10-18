@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b85743e2-3cf6-4e74-81f2-7b5f5ea67368" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.eve" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/currency converter.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/about-section/about-script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/about-section/about-style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/Afghanistan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/albaria.png.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/algeria.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/andorra.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/angola.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/argentina.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/armenia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/australia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/austria.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/azerbaijan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bahamas.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bahrain.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bangladesh.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/barbados.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/belarus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/belgium.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/belize.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bhutan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bolivia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bosnia-and-herzegovina.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/botswana.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/brunei.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/bulgaria.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/burundi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/cambodia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/canada.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/central-african-republic.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/chad.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/chile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/china.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/colombia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/comoros.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/costa-rica.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/croatia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/cuba.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/cyprus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/czech-republic.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/democratic-republic-of-congo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/denmark.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/djibouti.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/dominica.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/dominican-republic.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/ecuador.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/egypt.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/equatorial-guinea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/eritrea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/estonia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/eswatini.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/ethiopia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/fiji.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/finland.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/flag (3).png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/france.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/gabon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/gambia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/georgia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/germany.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/ghana.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/greece.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/grenada.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/guatemala.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/guinea-bissau.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/guyana.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/haiti.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/honduras.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/hungary.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/iceland.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/india.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/indonesia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/iran.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/iraq.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/ireland.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/israel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/italy.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/jamaica.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/japan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/jordan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/kazakhstan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/kenya.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/kiribati.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/kuwait.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/kyrgyzstan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/laos.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/lebanon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/lesotho.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/liberia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/libya.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/liechtenstein.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/luxembourg.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/madagascar.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/malawi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/malaysia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/maldives.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mali.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/map.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/marshall-island.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mauritania.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mauritius.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mexico.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/micronesia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/moldova.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/monaco.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mongolia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/montenegro.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/morocco.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/mozambique.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/myanmar.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/namibia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/nauru.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/nepal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/netherlands.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/new-zealand.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/nicaragua.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/niger.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/nigeria.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/north-korea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/north-macedonia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/norway.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/oman.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/pakistan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/palau.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/panama.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/papua-new-guinea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/paraguay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/peru.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/philippines.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/poland.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/qatar.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/romania.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/russia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/rwanda.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/saint-kitts-and-nevis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/saint-lucia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/saint-vincent-and-the-grenadines.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/samoa.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/san-marino.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/sao-tome-and-principe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/serbia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/seychelles.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/sierra-leone.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/singapore.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/solomon-islands.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/somalia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/south-africa.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/south-korea.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/south-sudan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/spain.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/sri-lanka.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/sudan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/suriname.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/sweden.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/switzerland.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/syria.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/taiwan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/tajikistan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/tanzania.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/thailand.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/togo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/tonga.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/trinidad-and-tobago.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/tunisia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/turkey.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/turkmenistan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/tuvalu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/uganda.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/uk.png (2).png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/ukraine.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/united-arab-emirates.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/united-states.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/uruguay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/uzbekistan.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/vanuatu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/vatican-city.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/venezuela.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/vietnam.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/world.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/yemen.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/zambia.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/flags/zimbabwe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/activity.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/battery.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/bell.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/convert-image.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/crack.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/exchange-rate.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/exchange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/happy-man.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/home.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/iphone-back.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/iphone-front.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/network.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/profile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/united-states.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/wi-fi.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-convert/currencies.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-convert/live-exchange.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-convert/live-exchange.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/eslint.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/next.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/postcss.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/public/file.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/public/globe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/public/next.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/public/vercel.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/public/window.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/src/app/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/src/app/globals.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/src/app/layout.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/src/app/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/tailwind.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange-rate/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/live-exchange.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/multiple-rate/multiple-script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/multiple-rate/multiple-style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/multiple.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/proXhange.project.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/second-page/second.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/second-page/second.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/second.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/steps.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2uzHmeRKNCyeqsxSeZp6TRdGL5f" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;AndroidSdkUpdater&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b85743e2-3cf6-4e74-81f2-7b5f5ea67368" name="Changes" comment="" />
+      <created>1743244645256</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743244645256</updated>
+    </task>
+    <servers />
+  </component>
+</project>

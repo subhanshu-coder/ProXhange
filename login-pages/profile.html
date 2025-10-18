@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - ProXhange</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Profile Page Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #64b3f4, #c2e59c);
+            margin: 0;
+            padding: 0;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #64b3f4;
+        }
+
+        .profile-container {
+            max-width: 1000px;
+            margin: 100px auto 40px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, #3494e6, #ec6ead);
+            padding: 30px;
+            position: relative;
+            color: white;
+            text-align: center;
+        }
+
+        .profile-photo-container {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin: 0 auto;
+            z-index: 1;
+        }
+
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-upload {
+            position: absolute;
+            bottom: 0;
+            right: 10px;
+            background: #fff;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-upload input {
+            display: none;
+        }
+
+        .photo-upload i {
+            color: #3494e6;
+            font-size: 18px;
+        }
+
+        .profile-name {
+            margin-top: 20px;
+            font-size: 26px;
+            font-weight: 600;
+        }
+
+        .profile-email {
+            margin-top: 5px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .profile-date {
+            margin-top: 10px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .profile-tabs {
+            display: flex;
+            background-color: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .profile-tab {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .profile-tab.active {
+            background-color: #fff;
+            border-bottom: 3px solid #3494e6;
+            color: #3494e6;
+        }
+
+        .profile-tab:hover:not(.active) {
+            background-color: #eef2f7;
+        }
+
+        .profile-content {
+            padding: 30px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-input:focus {
+            border-color: #3494e6;
+            outline: none;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #3494e6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 148, 230, 0.3);
+        }
+
+        .logout-btn {
+            background-color: #e74c3c;
+            margin-top: 30px;
+        }
+
+        .logout-btn:hover {
+            background-color: #c0392b;
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">💱ProXhange</div>
+            <ul class="nav-links">
+                <li><a href="../multiple.html">Converter</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Profile Content -->
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-photo-container">
+                <img src="https://via.placeholder.com/150" alt="Profile Photo" class="profile-photo" id="profilePhoto">
+                <label for="photoUpload" class="photo-upload">
+                    <i class="fas fa-camera"></i>
+                    <input type="file" id="photoUpload" accept="image/*">
+                </label>
+            </div>
+            <h1 class="profile-name" id="profileName">Loading...</h1>
+            <p class="profile-email" id="profileEmail">Loading...</p>
+            <p class="profile-date" id="profileDate">Member since: Loading...</p>
+        </div> 
+        
+        <div class="profile-tabs">
+            <div class="profile-tab active" data-tab="info">Personal Info</div>
+            <div class="profile-tab" data-tab="security">Security</div>
+        </div>
+        
+        <div class="profile-content">
+            <!-- Personal Info Tab -->
+            <div class="tab-content active" id="info-tab">
+                <h2 class="section-title">Personal Information</h2>
+                <form id="profileInfoForm">
+                    <div class="form-group">
+                        <label class="form-label">Display Name</label>
+                        <input type="text" class="form-input" id="displayName" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" id="email" disabled>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number (Optional)</label>
+                        <input type="tel" class="form-input" id="phone" placeholder="Your phone number">
+                    </div>
+                    <button type="submit" class="btn">Save Changes</button>
+                </form>
+                
+                <button id="logoutButton" class="btn logout-btn">Logout</button>
+            </div>
+            
+            <!-- Security Tab -->
+            <div class="tab-content" id="security-tab">
+                <h2 class="section-title">Security Settings</h2>
+                <form id="passwordForm">
+                    <div class="form-group">
+                        <label class="form-label">Current Password</label>
+                        <input type="password" class="form-input" id="currentPassword" placeholder="Enter current password">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">New Password</label>
+                        <input type="password" class="form-input" id="newPassword" placeholder="Enter new password">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Confirm New Password</label>
+                        <input type="password" class="form-input" id="confirmPassword" placeholder="Confirm new password">
+                    </div>
+                    <button type="submit" class="btn">Update Password</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Logout Functionality
+        document.getElementById('logoutButton').addEventListener('click', logout);
+        document.getElementById('logoutBtn').addEventListener('click', logout);
+        
+        function logout(e) {
+            e.preventDefault();
+            alert('Logged out successfully!');
+            window.location.href = '../login.html';
+        }
+    </script>
+</body>
+</html>

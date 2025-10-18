@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "module": "commonjs",
+    "checkJs": false,
+    "strict": false
+  },
+  "exclude": ["node_modules"]
+}

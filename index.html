@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProXhange - Currency Exchange</title>
+    <link rel="stylesheet" href="multiple-rate/multiple-style.css">
+    <link rel="stylesheet" href="live-convert/live-exchange.css">
+    
+
+    <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js"></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- <header> -->
+                <div class="logo"> 💱ProXhange</div>
+                <div class="hamburger-menu" id="hamburgerMenu">☰</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#">Converter</a></li>
+                    <!-- <li><a href="#exchange-section">Currency Exchange</a></li> -->
+                    <li><a href="features.html">features</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="login.html">Login/Signup</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- <label for="theme-toggle" class="theme-toggle-label"></label> -->
+        <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox" title="Toggle Theme">
+        <div class="menu-icon" onclick="toggleMenu()"></div>
+<!-- First Page (Existing Page Content) -->
+<section class="page-1" id="first-page">
+    <nav>
+   
+        <div class="hero-text">
+            <h1>Convert Like a Pro – Anytime, Anywhere!</h1>
+            <p class="subtitle">Seamless currency exchange at your fingertips – fast, accurate, and reliable.</p>
+        </div>
+
+        <!-- <a href="#about" class="nav-btn">Scroll Down ↓</a> -->
+    <!-- </div> -->
+    <!-- </section> -->
+
+    
+    <div class="background-particles"></div> 
+    
+    <div class="world-container">
+        <div class="converter-header">
+            <h3>ProXchange Currency</h3>
+        </div>
+        
+        <div class="converter-wrapper">
+            <div class="converter-map">
+                <!-- From Country Dropdown -->
+                <div class="country-selector from-country">
+                    <div class="flag-container">
+                        <img src="flags/united-states.png" alt="From Country">
+                        <div class="flag-overlay"></div>
+                    </div>
+                    <select id="fromCountry">
+                        <!-- Dynamic options will be populated -->
+                    </select>
+                </div>
+                
+                <div class="converter-arrow">
+                    <button id="reverseButton" class="reverse-btn">🔄</button>
+                </div>
+                
+                <!-- To Country Dropdown -->
+                <div class="country-selector to-country">
+                    <div class="flag-container">
+                        <img src="flags/india.png" alt="To Country">
+                        <div class="flag-overlay"></div>
+                    </div>
+                    <select id="toCountry">
+                        <!-- Dynamic options will be populated -->
+                    </select>
+                </div>
+            </div>
+            
+            <div class="amount-section">
+                <div class="input-wrapper">
+                    <input type="number" id="amount" placeholder="Enter Amount">
+                    <div class="input-icon">💰</div>
+                </div>
+                <button onclick="convertCurrency()">
+                    <span class="button-text">Convert</span>
+                    <span class="button-icon">🔄</span>
+                </button>
+            </div>
+        </div>
+        
+        <div id="result" class="conversion-result">
+            Conversion Result
+        </div>
+
+        <div class="currency-insights">
+            <div class="currency-rates">
+                <div class="rate-indicator">
+                    <span class="rate-label">Exchange Rate</span>
+                    <span id="exchange-rate" class="rate-value">-</span>
+                </div>
+                <div class="rate-indicator">
+                    <span class="rate-label">Last Updated</span>
+                    <span id="last-updated" class="rate-value">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+</section>
+
+
+<!-- Second Page (Currency Exchange) -->
+<section class="page-2" id="second-page">
+    <div class="outer-container">
+        <div class="inner-container">
+            <div class="text-container">
+                <div class="text-box">
+                    <h1>Why Choose ProXhance?</h1>
+                </div>
+                <div class="text-box">
+                    <p>Real-time currency exchange with premium UI.</p>
+                </div>
+                <div class="text-box">
+                    <p>Seamless transactions with a single click.</p>
+                </div>
+                <div class="text-box">
+                    <p>Graph insights for historical data trends.</p>
+                </div>
+            </div>
+    
+            <div class="iphone-container" id="iphoneScreen">
+                <img src="images/iphone-front.png" alt="iPhone Front" class="iphone-image">
+                <div class="status-bar">
+                    <span class="time">9:41</span>
+                    <div class="right-icons">
+                        <img src="images/network.png" alt="Network">
+                        <img src="images/wi-fi.png" alt="WiFi">
+                        <img src="images/battery.png" alt="Battery">
+                    </div>
+                </div>
+                <div class="header-section-2">
+                    <div class="profile-container">
+                        <img src="images/profile.png" alt="Profile" class="profile-icon">
+                        <p class="Welcome-text">Welcome</p>
+                    </div>
+                    <img src="images/bell.png" alt="Bell Icon" class="bell-icon">
+                </div>
+                <div class="currency-converter">
+                    <img src="images/convert-image.png" alt="Currency Converter">
+                </div>
+                <div class="bottom-icons">
+                    <div class="icon"><img src="images/home.png" alt="Home"><span>Home</span></div>
+                    <div class="icon"><img src="images/activity.png" alt="Activity"><span>Activity</span></div>
+                    <div class="icon"><img src="images/exchange.png" alt="Convert"><span>Convert</span></div>
+                    <div class="icon"><img src="images/exchange-rate.png" alt="Chart"><span>Chart</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+   <!-- /* Third Page (Contact Section) */ -->
+    <section class="page-3" id="Third-page">
+    <div class="background-animation"></div>
+    
+    <div class="header-section-3">
+        <div class="header-content">
+            <h1 class="animated-text">Global Currency Converter</h1>
+            <p class="subheader">Instant, Accurate, Seamless Conversions</p>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="glass-container">
+            <div class="country-selection">
+                <div class="select-wrapper">
+                    <label>Source Currency</label>
+                    <select id="sourceCountry" class="country-select">
+                        <option value="">Select Source Country</option>
+                    </select>
+                </div>
+                <div class="select-wrapper">
+                    <label>Target Currency</label>
+                    <select id="targetCountry" class="country-select">
+                        <option value="">Select Target Country</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="conversion-buttons">
+                <button id="convertButton" class="premium-button">
+                    <span>Convert Currency</span>
+                </button>
+            </div>
+
+            <div class="conversion-containers">
+                <div class="conversion-wrapper">
+                    <div id="conversionDirectionSource" class="conversion-direction">
+                        USD to INR Conversion
+                    </div>
+                    <div id="sourceToTargetContainer" class="conversion-container"></div>
+                </div>
+                <div class="conversion-wrapper">
+                    <div id="conversionDirectionTarget" class="conversion-direction">
+                        INR to USD Conversion
+                    </div>
+                    <div id="targetToSourceContainer" class="conversion-container"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- /* Fourth Page (About Section) */ -->
+     <!-- <section> -->
+    <iframe src="live-exchange.html" width="100%" height="900px"></iframe>
+    <section class="Page-5" id="Fifth-page">
+        <iframe src="steps.html" width="100%" height="3100px"></iframe>
+       </section>
+       <!-- <script>
+        // Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyAblQIcqTbYBuqHhWcIpLzTLAQ22EYT1fo",
+            authDomain: "currency-converter-cascade.firebaseapp.com",
+            projectId: "currency-converter-cascade",
+            storageBucket: "currency-converter-cascade.appspot.com",
+            messagingSenderId: "378823151951",
+            appId: "1:378823151951:web:a97c27c7eca487e40b3aa2",
+            measurementId: "G-DVNZPM77CS"
+        };
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+
+        // Check user authentication state
+        auth.onAuthStateChanged((user) => {
+            if (user) {
+                document.getElementById("loginLink").style.display = "none";
+                document.getElementById("userProfileContainer").style.display = "block";
+                document.getElementById("userDisplayName").textContent = user.email;
+            } else {
+                document.getElementById("loginLink").style.display = "block";
+                document.getElementById("userProfileContainer").style.display = "none";
+            }
+        });
+        
+        // Logout function
+        function logoutUser() {
+            auth.signOut()
+                .then(() => {
+                    alert("Logged out successfully!");
+                    window.location.href = "login.html";
+                })
+                .catch((error) => {
+                    console.error("Logout error:", error.message);
+                });
+        }
+    </script> -->
+ <!-- <script src="index.js"></script> -->
+    <script src="multiple-rate/multiple-script.js"></script>
+</body>
+</html>

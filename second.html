@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Currency Converter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="second-page/second.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="header-section">
+        <div class="header-content">
+            <h1 class="animated-text">Global Currency Converter</h1>
+            <p class="subheader">Instant, Accurate, Seamless Conversions</p>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="glass-container">
+            <div class="country-selection">
+                <div class="select-wrapper">
+                    <label>Source Currency</label>
+                    <select id="sourceCountry" class="country-select">
+                        <option value="">Select Source Country</option>
+                    </select>
+                </div>
+                <div class="select-wrapper">
+                    <label>Target Currency</label>
+                    <select id="targetCountry" class="country-select">
+                        <option value="">Select Target Country</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="conversion-buttons">
+                <button id="convertButton" class="premium-button">
+                    <span>Convert Currency</span>
+                </button>
+            </div>
+
+            <div class="conversion-containers">
+                <div class="conversion-wrapper">
+                    <div id="conversionDirectionSource" class="conversion-direction">
+                        USD to INR Conversion
+                    </div>
+                    <div id="sourceToTargetContainer" class="conversion-container"></div>
+                </div>
+                <div class="conversion-wrapper">
+                    <div id="conversionDirectionTarget" class="conversion-direction">
+                        INR to USD Conversion
+                    </div>
+                    <div id="targetToSourceContainer" class="conversion-container"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="second-page/second.js"></script>
+</body>
+</html>
